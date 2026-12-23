@@ -1,0 +1,46 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+publish/
+[Tt]est[Rr]esult*/
+*.nupkg
+*.snupkg
+
+# IDEs / Editors
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+*.swp
+*~
+
+# Sensitive Vault data, backups, temporary files, and keys
+# Never commit real or test vault files or master key artifacts!
+data/*
+!data/.gitkeep
+*.dat
+*.vault
+*.bak
+*.backup
+*.tmp
+*.temp
+*.key
+*.pem
+*.pfx
+*.p12
+*.kdbx
+secrets.json
+appsettings.Local.json
+appsettings.*.local.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# .NET CLI local logs/dumps
+*.log
+*.dmp
